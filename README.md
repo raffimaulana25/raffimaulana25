@@ -6,7 +6,7 @@
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?raffimaulana25=USERNAME&label=Profile%20Views&color=555555&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=raffimaulana25&label=Profile%20Views&color=555555&style=flat" />
 <img src="https://img.shields.io/github/followers/raffimaulana25?label=Followers&style=flat&logo=github" />
 
 <br><br>
